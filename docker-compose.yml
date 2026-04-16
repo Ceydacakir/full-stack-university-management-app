@@ -1,0 +1,32 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: university_db
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=YourStrongPassword123!
+    ports:
+      - "1433:1433"
+
+  backend:
+    build:
+      context: ./UniversityManagement
+      dockerfile: UniversityManagement.API/Dockerfile
+    container_name: university_api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Server=db;Database=UniversityDb;User Id=sa;Password=YourStrongPassword123!;TrustServerCertificate=True;
+    ports:
+      - "7125:7125"
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./Frontend/university-management-frontend
+      dockerfile: Dockerfile
+    container_name: university_ui
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend

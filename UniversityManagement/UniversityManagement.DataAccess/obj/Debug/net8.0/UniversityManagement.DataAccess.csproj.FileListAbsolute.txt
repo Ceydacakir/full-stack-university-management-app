@@ -1,0 +1,35 @@
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.deps.json
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.runtimeconfig.json
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.csproj.AssemblyReference.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.AssemblyInfoInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.AssemblyInfo.cs
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\Universi.73169F1D.Up2Date
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\refint\UniversityManagement.DataAccess.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.genruntimeconfig.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\ref\UniversityManagement.DataAccess.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.deps.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.runtimeconfig.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.DataAccess.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.AssemblyInfo.cs
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.sourcelink.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\Universi.73169F1D.Up2Date
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\refint\UniversityManagement.DataAccess.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\UniversityManagement.DataAccess.genruntimeconfig.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DataAccess\obj\Debug\net8.0\ref\UniversityManagement.DataAccess.dll

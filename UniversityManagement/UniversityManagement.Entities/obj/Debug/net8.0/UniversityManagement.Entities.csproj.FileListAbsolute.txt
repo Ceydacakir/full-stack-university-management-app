@@ -1,0 +1,23 @@
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\bin\Debug\net8.0\UniversityManagement.Entities.deps.json
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.AssemblyInfoInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.AssemblyInfo.cs
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.csproj.CoreCompileInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\refint\UniversityManagement.Entities.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\ref\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\bin\Debug\net8.0\UniversityManagement.Entities.deps.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.AssemblyInfoInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.AssemblyInfo.cs
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.sourcelink.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\refint\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Entities\obj\Debug\net8.0\ref\UniversityManagement.Entities.dll

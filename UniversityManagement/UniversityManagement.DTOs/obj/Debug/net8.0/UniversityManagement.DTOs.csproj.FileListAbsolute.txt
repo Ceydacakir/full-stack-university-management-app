@@ -1,0 +1,31 @@
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.DTOs.deps.json
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.DTOs.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.DTOs.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.AssemblyInfoInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.AssemblyInfo.cs
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.csproj.CoreCompileInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\refint\UniversityManagement.DTOs.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\ref\UniversityManagement.DTOs.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.csproj.AssemblyReference.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\Universi.29608A94.Up2Date
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.DTOs.deps.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.DTOs.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.DTOs.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.csproj.AssemblyReference.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.AssemblyInfoInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.AssemblyInfo.cs
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.csproj.CoreCompileInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.sourcelink.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\Universi.29608A94.Up2Date
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\refint\UniversityManagement.DTOs.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\UniversityManagement.DTOs.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.DTOs\obj\Debug\net8.0\ref\UniversityManagement.DTOs.dll

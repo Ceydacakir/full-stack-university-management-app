@@ -1,0 +1,39 @@
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Business.deps.json
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Business.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Business.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DataAccess.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DTOs.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DataAccess.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DTOs.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.csproj.AssemblyReference.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.AssemblyInfoInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.AssemblyInfo.cs
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.csproj.CoreCompileInputs.cache
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\Universi.6C2A2BBF.Up2Date
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\refint\UniversityManagement.Business.dll
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.pdb
+C:\Users\ismet\Desktop\cey\2026 bahar\web2 ödev\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\ref\UniversityManagement.Business.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Business.deps.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Business.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Business.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DataAccess.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DTOs.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Entities.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DataAccess.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.DTOs.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\bin\Debug\net8.0\UniversityManagement.Entities.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.csproj.AssemblyReference.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.AssemblyInfoInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.AssemblyInfo.cs
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.csproj.CoreCompileInputs.cache
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.sourcelink.json
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\Universi.6C2A2BBF.Up2Date
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\refint\UniversityManagement.Business.dll
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\UniversityManagement.Business.pdb
+C:\Users\Ceyda\Desktop\2023150011proje2\proje2\UniversityManagement\UniversityManagement.Business\obj\Debug\net8.0\ref\UniversityManagement.Business.dll

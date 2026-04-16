@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "UniversityManagement.DTOs/1.0.0": {
+        "dependencies": {
+          "UniversityManagement.Entities": "1.0.0"
+        },
+        "runtime": {
+          "UniversityManagement.DTOs.dll": {}
+        }
+      },
+      "UniversityManagement.Entities/1.0.0": {
+        "runtime": {
+          "UniversityManagement.Entities.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UniversityManagement.DTOs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UniversityManagement.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

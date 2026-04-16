@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2504A922-3324-4FDF-9014-B262DDFE98AD}|UniversityManagement.API\\UniversityManagement.API.csproj|c:\\users\\ceyda\\desktop\\2023150011proje2\\proje2\\universitymanagement\\universitymanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2504A922-3324-4FDF-9014-B262DDFE98AD}|UniversityManagement.API\\UniversityManagement.API.csproj|solutionrelative:universitymanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2504A922-3324-4FDF-9014-B262DDFE98AD}|UniversityManagement.API\\UniversityManagement.API.csproj|c:\\users\\ceyda\\desktop\\2023150011proje2\\proje2\\universitymanagement\\universitymanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2504A922-3324-4FDF-9014-B262DDFE98AD}|UniversityManagement.API\\UniversityManagement.API.csproj|solutionrelative:universitymanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2504A922-3324-4FDF-9014-B262DDFE98AD}|UniversityManagement.API\\UniversityManagement.API.csproj|c:\\users\\ceyda\\desktop\\2023150011proje2\\proje2\\universitymanagement\\universitymanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2504A922-3324-4FDF-9014-B262DDFE98AD}|UniversityManagement.API\\UniversityManagement.API.csproj|solutionrelative:universitymanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\UniversityManagement.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "UniversityManagement.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\UniversityManagement.API\\appsettings.Development.json",
+              "RelativeToolTip": "UniversityManagement.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T08:04:50.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\UniversityManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "UniversityManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\UniversityManagement.API\\appsettings.json",
+              "RelativeToolTip": "UniversityManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T08:04:46.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\UniversityManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "UniversityManagement.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Ceyda\\Desktop\\2023150011proje2\\proje2\\UniversityManagement\\UniversityManagement.API\\Program.cs",
+              "RelativeToolTip": "UniversityManagement.API\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T08:04:35.461Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
